@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>개인정보처리방침 - 루나데이</title>
+<style>
+  @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Pretendard Variable', -apple-system, sans-serif; background: #fafafa; color: #333; line-height: 1.8; }
+  .container { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
+  h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; color: #1a1a1a; }
+  .app-name { font-size: 16px; color: #7b1fa2; margin-bottom: 32px; }
+  .updated { font-size: 13px; color: #999; margin-bottom: 40px; }
+  h2 { font-size: 20px; font-weight: 700; margin: 36px 0 12px; color: #1a1a1a; border-left: 4px solid #7b1fa2; padding-left: 12px; }
+  h3 { font-size: 16px; font-weight: 600; margin: 20px 0 8px; color: #333; }
+  p { margin: 8px 0; font-size: 15px; }
+  ul { margin: 8px 0 8px 20px; }
+  li { font-size: 15px; margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  th, td { border: 1px solid #e0e0e0; padding: 10px 12px; font-size: 14px; text-align: left; }
+  th { background: #f5f0fb; font-weight: 600; }
+  .highlight { background: #f5f0fb; padding: 16px; border-radius: 8px; margin: 12px 0; }
+  .footer { margin-top: 60px; padding-top: 20px; border-top: 1px solid #e0e0e0; font-size: 13px; color: #999; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>개인정보처리방침</h1>
+<div class="app-name">루나데이 - 생리주기 AI 상담</div>
+<div class="updated">시행일: 2026년 3월 27일 | 최종 수정일: 2026년 3월 27일</div>
+
+<p>changmon(이하 "회사")은 「개인정보 보호법」에 따라 이용자의 개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 하기 위하여 다음과 같이 개인정보 처리방침을 수립·공개합니다.</p>
+
+<h2>1. 수집하는 개인정보 항목</h2>
+
+<h3>1-1. 필수 수집 항목</h3>
+<table>
+  <tr><th>항목</th><th>수집 목적</th><th>보관 방식</th></tr>
+  <tr><td>생리 시작일, 주기 길이, 생리 기간</td><td>주기 예측 및 건강 정보 제공</td><td>기기 내 저장 (Hive) + 선택적 서버 동기화</td></tr>
+  <tr><td>기분, 증상, 분비물 기록</td><td>건강 패턴 분석 및 맞춤 정보 제공</td><td>기기 내 저장 (Hive) + 선택적 서버 동기화</td></tr>
+</table>
+
+<h3>1-2. 선택 수집 항목 (로그인 시)</h3>
+<table>
+  <tr><th>항목</th><th>수집 목적</th><th>보관 방식</th></tr>
+  <tr><td>Google 계정 정보 (이름, 이메일, 프로필 사진)</td><td>계정 식별 및 데이터 동기화</td><td>서버 (MongoDB, 암호화 전송)</td></tr>
+  <tr><td>닉네임</td><td>커뮤니티 활동 시 표시</td><td>기기 내 + 서버</td></tr>
+</table>
+
+<h3>1-3. 수집하지 않는 정보</h3>
+<div class="highlight">
+<ul>
+  <li>주민등록번호, 여권번호 등 고유식별정보</li>
+  <li>위치 정보 (GPS)</li>
+  <li>연락처, 통화 기록, 문자 메시지</li>
+  <li>사진, 동영상 등 미디어 파일</li>
+  <li>금융 정보 (카드번호, 계좌번호)</li>
+</ul>
+</div>
+
+<h2>2. 개인정보의 처리 목적</h2>
+<ul>
+  <li><strong>서비스 제공:</strong> 생리주기 예측, 호르몬 변화 정보, AI 건강 상담</li>
+  <li><strong>맞춤 정보:</strong> 주기 단계별 건강 팁, 컨디션 분석</li>
+  <li><strong>커뮤니티:</strong> 게시글 작성, 댓글, 공유 기능</li>
+  <li><strong>서비스 개선:</strong> 앱 사용 통계 (비식별 데이터)</li>
+</ul>
+
+<h2>3. 개인정보의 보유 및 이용 기간</h2>
+<ul>
+  <li><strong>기기 내 데이터:</strong> 앱 삭제 시 자동 삭제</li>
+  <li><strong>서버 데이터:</strong> 회원 탈퇴 시 즉시 삭제 (탈퇴 후 30일 이내 완전 파기)</li>
+  <li><strong>비로그인 사용자:</strong> 모든 데이터가 기기 내에만 저장되며, 서버로 전송되지 않습니다.</li>
+</ul>
+
+<h2>4. 개인정보의 제3자 제공</h2>
+<div class="highlight">
+<p><strong>회사는 이용자의 개인정보를 제3자에게 제공하지 않습니다.</strong></p>
+<p>단, 다음의 경우에는 예외로 합니다:</p>
+<ul>
+  <li>이용자가 사전에 동의한 경우</li>
+  <li>법률에 의해 요구되는 경우</li>
+</ul>
+</div>
+
+<h2>5. 개인정보의 처리 위탁</h2>
+<table>
+  <tr><th>위탁업체</th><th>위탁 업무</th><th>보유 기간</th></tr>
+  <tr><td>Google Cloud Platform</td><td>서버 호스팅 및 데이터 저장</td><td>서비스 이용 기간</td></tr>
+  <tr><td>Google Firebase</td><td>사용자 인증 (Google 로그인)</td><td>서비스 이용 기간</td></tr>
+  <tr><td>OpenAI</td><td>AI 건강 상담 응답 생성</td><td>응답 생성 후 즉시 삭제*</td></tr>
+</table>
+<p style="font-size: 13px; color: #666;">* AI 상담 시 전송되는 데이터에는 개인 식별 정보가 포함되지 않으며, 주기 정보와 증상 데이터만 익명으로 전달됩니다.</p>
+
+<h2>6. 이용자의 권리와 행사 방법</h2>
+<p>이용자는 다음의 권리를 행사할 수 있습니다:</p>
+<ul>
+  <li><strong>열람 요구:</strong> 수집된 개인정보의 열람을 요구할 수 있습니다.</li>
+  <li><strong>정정·삭제 요구:</strong> 부정확한 개인정보의 정정 또는 삭제를 요구할 수 있습니다.</li>
+  <li><strong>처리 정지 요구:</strong> 개인정보의 처리 정지를 요구할 수 있습니다.</li>
+  <li><strong>계정 삭제:</strong> 앱 설정 > 계정 삭제를 통해 모든 데이터를 즉시 삭제할 수 있습니다.</li>
+  <li><strong>동의 철회:</strong> 개인정보 수집·이용 동의를 철회할 수 있습니다.</li>
+</ul>
+
+<h2>7. 개인정보의 안전성 확보 조치</h2>
+<ul>
+  <li>서버-클라이언트 간 HTTPS(TLS 1.2+) 암호화 통신</li>
+  <li>JWT 토큰 기반 인증으로 무단 접근 방지</li>
+  <li>MongoDB 접근 제어 및 네트워크 격리</li>
+  <li>SSH 키 기반 서버 접근 (비밀번호 로그인 차단)</li>
+  <li>정기적인 보안 업데이트 적용</li>
+</ul>
+
+<h2>8. 아동(만 14세 미만)의 개인정보 보호</h2>
+<p>회사는 만 14세 미만 아동의 개인정보를 수집하지 않습니다. 만 14세 미만 이용자는 법정대리인(보호자)의 동의 없이 서비스에 가입할 수 없습니다.</p>
+<p>다만, 로그인 없이 사용하는 기능(주기 계산, 건강 정보 열람 등)은 개인정보를 수집하지 않으므로 연령 제한 없이 이용 가능합니다.</p>
+
+<h2>9. AI 건강 상담 면책 조항</h2>
+<div class="highlight">
+<p><strong>루나데이의 AI 건강 상담은 일반적인 건강 정보를 제공하는 것으로, 의학적 진단이나 치료를 대체하지 않습니다.</strong></p>
+<ul>
+  <li>AI가 제공하는 정보는 참고용이며, 전문 의료 상담을 대체할 수 없습니다.</li>
+  <li>증상이 심하거나 지속되는 경우, 반드시 산부인과 전문의와 상담하시기 바랍니다.</li>
+  <li>AI 상담 내용을 근거로 한 자가 진단 및 자가 치료는 권장하지 않습니다.</li>
+</ul>
+</div>
+
+<h2>10. 개인정보 보호책임자</h2>
+<table>
+  <tr><th>구분</th><th>내용</th></tr>
+  <tr><td>성명</td><td>이병창</td></tr>
+  <tr><td>이메일</td><td>lasjk7@gmail.com</td></tr>
+  <tr><td>앱 이름</td><td>루나데이 - 생리주기 AI 상담</td></tr>
+</table>
+
+<h2>11. 개인정보 처리방침 변경</h2>
+<p>이 개인정보 처리방침은 2026년 3월 27일부터 적용됩니다. 법률이나 서비스의 변경에 따라 내용의 추가, 삭제 및 수정이 있을 시에는 변경 사항 시행 7일 전부터 앱 내 공지를 통하여 고지할 것입니다.</p>
+
+<div class="footer">
+  <p>&copy; 2026 changmon. All rights reserved.</p>
+  <p>루나데이 - 생리주기 AI 상담 | com.lbc.lunaday</p>
+</div>
+
+</div>
+</body>
+</html>
